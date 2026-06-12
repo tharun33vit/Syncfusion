@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fa;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111827;
+  color: white;
+  padding: 10px 20px;
+}
+
+.nav-left .logo {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.nav-center {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-center button {
+  background: #1f2937;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nav-center button:hover {
+  background: #374151;
+}
+
+.nav-center button.active {
+  background: #2563eb;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.page {
+  padding: 20px;
+}
+
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-top: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-danger {
+  background: #dc2626;
+}
+
+.btn-success {
+  background: #16a34a;
+}
+
+
+.auth-box {
+  width: 300px;
+  margin: 60px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.auth-box input {
+  width: 100%;
+  margin: 6px 0;
+  padding: 8px;
+}
+
+
+h2 {
+  margin-bottom: 10px;
+}
+
+.home-container {
+  text-align: center;
+  padding: 30px;
+}
+
+.home-img {
+  width: 100%;
+  max-width: 800px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.role {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #555;
+}
+
+.tagline {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #333;
+}
